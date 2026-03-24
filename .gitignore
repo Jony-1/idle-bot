@@ -1,0 +1,22 @@
+# Dependencias de Python
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+
+# Archivos grandes de OpenCV
+*.pyd
+
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
